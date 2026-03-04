@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaunsar Heritage</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+<h2>Jaunsar</h2>
+
+<a href="../index.html" class="main-link">← Main Website</a>
+<hr>
+
+<a onclick="showSection('temples')">Temples</a>
+<a onclick="showSection('food')">Food</a>
+<a onclick="showSection('dance')">Dance</a>
+<a onclick="showSection('dress')">Dress</a>
+<a onclick="showSection('festivals')">Festivals</a>
+<a onclick="showSection('songs')">Songs</a>
+</div>
+
+<div class="main">
+
+<div class="hero">
+<h1>Jaunsar Heritage</h1>
+<p>Culture of Jaunsar-Bawar Region</p>
+</div>
+
+<!-- TEMPLES -->
+<section id="temples" class="section">
+<h2>Temples</h2>
+<div class="gallery">
+
+<div class="card temple"
+onclick="openModal('Mahasu Devta Temple','https://images.unsplash.com/photo-1501785888041-af3ef285b470','Mahasu Devta is the main deity worshipped in Jaunsar region.')">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<div class="overlay">
+<h3>Mahasu Devta</h3>
+<p>Sacred Temple</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FOOD -->
+<section id="food" class="section hidden">
+<h2>Food</h2>
+<div class="gallery">
+
+<div class="card food"
+onclick="openModal('Jaunsari Siddu','https://images.unsplash.com/photo-1504674900247-0877df9cc836','Traditional wheat-based steamed bread.')">
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+<div class="overlay">
+<h3>Siddu</h3>
+<p>Traditional Dish</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- DANCE -->
+<section id="dance" class="section hidden">
+<h2>Dance</h2>
+<div class="gallery">
+
+<div class="card dance"
+onclick="openModal('Harul Dance','https://images.unsplash.com/photo-1519671482749-fd09be7ccebf','Harul is a popular traditional dance of Jaunsar region.')">
+<img src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf">
+<div class="overlay">
+<h3>Harul</h3>
+<p>Traditional Dance</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- DRESS -->
+<section id="dress" class="section hidden">
+<h2>Dress</h2>
+<div class="gallery">
+
+<div class="card dress"
+onclick="openModal('Jaunsari Traditional Dress','https://images.unsplash.com/photo-1541099649105-f69ad21f3246','Traditional woolen attire suitable for mountain climate.')">
+<img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246">
+<div class="overlay">
+<h3>Traditional Dress</h3>
+<p>Jaunsari Identity</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FESTIVALS -->
+<section id="festivals" class="section hidden">
+<h2>Festivals</h2>
+<div class="gallery">
+
+<div class="card festival"
+onclick="openModal('Bissu Festival','https://images.unsplash.com/photo-1492684223066-81342ee5ff30','Bissu is the major festival celebrated in Jaunsar.')">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">
+<div class="overlay">
+<h3>Bissu</h3>
+<p>Major Festival</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- SONGS -->
+<section id="songs" class="section hidden">
+<h2>Jaunsari Songs</h2>
+
+<div class="gallery">
+
+<div class="card song">
+<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f">
+
+<div class="song-info">
+<h3>Harul Song</h3>
+<p>Traditional Jaunsari Folk Song</p>
+
+<audio controls>
+<source src="audio/harul.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+</div>
+
+</div>
+</section>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+<div class="modal-content">
+<span class="close" onclick="closeModal()">&times;</span>
+<h2 id="modalTitle"></h2>
+<img id="modalImage">
+<p id="modalText"></p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
